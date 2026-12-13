@@ -98,3 +98,5 @@ aws_lambda_function.chat: Refreshing state... [id=simplechat-chat]
 - 片付けの状況：済
 - `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
 - state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：バケット simplechat-tfstate-____________-us-east-1 を削除しました。
+
+- <dummy>どうもmainを傷つけてしまったようでＰＲがうまくできないので、１行追加します。
